@@ -1,0 +1,8 @@
+client/src/core/common/sidebar/index.tsx
+client/src/core/data/constants/index.ts
+client/src/core/data/json/sidebar-menu.tsx
+client/src/feature-module/router/all_routes.tsx
+client/src/feature-module/router/router.link.tsx
+server/src/models/index.ts
+server/src/resolvers/index.ts
+server/src/schema/index.ts
